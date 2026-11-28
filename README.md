@@ -1,10 +1,8 @@
-<img align="left" src="avatar.png" width="240" alt="Andrew’s biomedical data science avatar" />
+<img align="left" src="avatar_v2.png" width="240" alt="Andrew’s biomedical data science avatar" />
 
 ### Hi, I’m Andrew 👋
 
-I’m a molecular microbiologist turned data scientist in Melbourne,
-connecting biology, statistics, data engineering and software to help scientists
-make sense of their data.
+I’m a molecular microbiologist turned data scientist in Melbourne, passionate about combining biology, data engineering, statistics and software to solve scientific problems.
 
 🧪 **Building**: Biomedical analytics, scientific workflows, data pipelines
 and AI agents for research.
