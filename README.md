@@ -1,4 +1,4 @@
-<img align="left" src="avatar_v2.png" width="240" alt="Andrew’s biomedical data science avatar" />
+<img align="left" src="avatar_v2.png" width="230" alt="Andrew’s biomedical data science avatar" />
 
 ### Hi, I’m Andrew 👋
 
