@@ -1,4 +1,4 @@
-<img align="left" src="avatar_v2.png" width="240" alt="Andrew’s biomedical data science avatar" />
+<img align="left" src="avatar_v2.png" width="240" height="500" alt="Andrew’s biomedical data science avatar" />
 
 ### Hi, I’m Andrew 👋
 
@@ -13,6 +13,6 @@ and AI agents for research.
 
 🌱 **Exploring**: Computational biology/chemistry and image analysis
 
-🔭 **Outside work**: Astrophotography, Raspberry Pi, hiking and adventures
+🔭 **Outside work**: Astrophotography, Raspberry Pi and adventures
 with my ginger cat, Mochi.
 
